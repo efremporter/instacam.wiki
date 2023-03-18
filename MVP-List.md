@@ -22,10 +22,20 @@
 
 ### 6. Likes
 > * Users can like/unlike a post
-> * Likes can be hidden by the post's author
+> * Likes can be hidden by author of post
 
-### 7. Home Page
+### 7. Comments
+> * Users can create/delete comments on posts
+> * Comments can be deleted by author of post
+
+### 8. Home Page
 > * Users can visit their home page and see posts from people they follow
 
-### 8. Explore Page
+### 9. Explore Page
 > * Users can visit their explore page and see posts from people they don't follow
+
+### 10. Search
+> * Users can search for other users
+> * Users can navigate to other user's profile by clicking on search result
+> * Users have access to recent searches
+> * Users can delete search history and individual searches
