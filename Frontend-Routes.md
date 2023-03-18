@@ -1,0 +1,18 @@
+* `/`
+  * `PostIndex`
+    * `PostIndexItem`
+* `/signin`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `PostIndex`
+    * `PostIndexItem`
+* `/posts/new`
+  * `PostForm`
+* `/posts/:postId`
+  * `PostShow`
+* `/explore`
+  * `PostIndex`
+    * `PostIndexItem`
