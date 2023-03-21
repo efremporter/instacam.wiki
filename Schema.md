@@ -14,8 +14,8 @@
 * index on `username`, unique: true`
 * index on `name`
 * index on `session_token, unique: true`
-`has_many posts`
-`has_many follows`
+* `has_many posts`
+* `has_many follows`
 
 ### `posts`
 | column name | data type | details                        |
